@@ -1,0 +1,5 @@
+<input type="text" class="form-control my-5" [(ngModel)]="FilterByNameINParent" placeholder="enter product name"/>
+
+<!-- parent to child     $event   fire emit { } -->
+<app-products [FilterByNameInChild]="FilterByNameINParent" (prdProperty)="addToCartInParent($event)"></app-products>
+

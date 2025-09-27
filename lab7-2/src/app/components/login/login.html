@@ -1,0 +1,63 @@
+<h1 class="text-center my-5">login Page</h1>
+<div class="container mt-5 py-5">
+  <div class="form-container">
+    <h3 class="form-header">Login</h3>
+    @if(loginError){
+    <div class="alert alert-danger">{{ loginError }}</div>
+    }
+    <form #loginForm="ngForm" (ngSubmit)="handleLogin()">
+      <div class="mb-3">
+        <label for="email" class="form-label">Email address</label>
+        <input
+          type="email"
+          class="form-control"
+          id="email"
+          name="email"
+          required
+          [(ngModel)]="loginData.email"
+          #email="ngModel"
+          [ngClass]="{
+              'is-invalid': (email.touched || email.dirty) && email.invalid,
+              'is-valid': email.valid
+            }"
+        />
+        <div class="invalid-feedback">
+          {{ email.errors?.['required'] ? 'Email is required' :
+          email.errors?.['email'] ? 'Invalid email format' : '' }}
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <input
+          type="password"
+          class="form-control"
+          id="password"
+          name="password"
+          required
+          minlength="6"
+          [(ngModel)]="loginData.password"
+          #password="ngModel"
+          [ngClass]="{
+              'is-invalid': (password.touched || password.dirty) && password.invalid,
+              'is-valid': password.valid
+            }"
+        />
+        <div class="invalid-feedback">
+          {{ password.errors?.['required'] ? 'Password is required' :
+          password.errors?.['minlength'] ? 'Password must be at least 6
+          characters' : '' }}
+        </div>
+      </div>
+
+      <button
+        type="submit"
+        class="btn btn-primary w-100"
+        [disabled]="loginForm.invalid"
+      >
+        Login
+      </button>
+    </form>
+
+  </div>
+</div>

@@ -1,0 +1,12 @@
+<h2>Shopping Cart</h2>
+<!-- Example product list for demonstration -->
+<ul>
+  <li *ngFor="let product of products">
+    {{ product.productName }}
+    <!-- RouterLink version -->
+    <a [routerLink]="['/products', product.productId]" class="btn btn-info btn-sm mx-2">Details (Link)</a>
+    <!-- Router.navigate version -->
+    <button (click)="goToDetails(product.productId)" class="btn btn-primary btn-sm">Details (Navigate)</button>
+  </li>
+</ul>
+<p>Your shopping cart is empty. Add some products!</p>

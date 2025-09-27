@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "productId": 1,
+      "productName": "Product 1",
+      "productPrice": 100,
+      "productQuantity": 10,
+      "productImgUrl": "https://picsum.photos/seed/1/300/200",
+      "categoryId": 1
+    },
+    {
+      "productId": 2,
+      "productName": "Product 2",
+      "productPrice": 200,
+      "productQuantity": 20,
+      "productImgUrl": "https://picsum.photos/seed/2/300/200",
+      "categoryId": 2
+    },
+    {
+      "productId": 3,
+      "productName": "Product 3",
+      "productPrice": 300,
+      "productQuantity": 30,
+      "productImgUrl": "https://picsum.photos/seed/3/300/200",
+      "categoryId": 3
+    },
+    {
+      "productId": 4,
+      "productName": "Product 4",
+      "productPrice": 400,
+      "productQuantity": 15,
+      "productImgUrl": "https://picsum.photos/seed/4/300/200",
+      "categoryId": 1
+    },
+    {
+      "productId": 5,
+      "productName": "Product 5",
+      "productPrice": 500,
+      "productQuantity": 5,
+      "productImgUrl": "https://picsum.photos/seed/5/300/200",
+      "categoryId": 2
+    },
+    {
+      "productId": 6,
+      "productName": "Product 6",
+      "productPrice": 600,
+      "productQuantity": 8,
+      "productImgUrl": "https://picsum.photos/seed/6/300/200",
+      "categoryId": 3
+    },
+    {
+      "productId": 7,
+      "productName": "Product 7",
+      "productPrice": 700,
+      "productQuantity": 12,
+      "productImgUrl": "https://picsum.photos/seed/7/300/200",
+      "categoryId": 1
+    },
+    {
+      "productId": 8,
+      "productName": "Product 8",
+      "productPrice": 800,
+      "productQuantity": 18,
+      "productImgUrl": "https://picsum.photos/seed/8/300/200",
+      "categoryId": 2
+    },
+    {
+      "productId": 9,
+      "productName": "Product 9",
+      "productPrice": 900,
+      "productQuantity": 22,
+      "productImgUrl": "https://picsum.photos/seed/9/300/200",
+      "categoryId": 3
+    },
+    {
+      "productId": 10,
+      "productName": "Product 10",
+      "productPrice": 1000,
+      "productQuantity": 25,
+      "productImgUrl": "https://picsum.photos/seed/10/300/200",
+      "categoryId": 1
+    }
+  ]
+}

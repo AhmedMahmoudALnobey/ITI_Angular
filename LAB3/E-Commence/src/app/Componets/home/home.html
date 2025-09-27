@@ -1,0 +1,9 @@
+<div style="display: flex; align-items: baseline;">
+    <img src={{storeProperty.storeLogo}} style="width: 80px; height: 80px; margin: 10px; border-radius: 50%;"/>
+    <h1>{{storeProperty.storeName}}</h1>
+</div>  
+<ul>
+    @for(items of storeProperty.storeBranches; track items){
+        <li>{{items}}</li>
+    }
+</ul>

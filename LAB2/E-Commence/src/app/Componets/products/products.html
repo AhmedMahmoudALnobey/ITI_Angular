@@ -1,0 +1,75 @@
+<!-- <div class="card" style="width: 18rem;">
+  <!-- <img src={{ProductList.productImage}} class="card-img-top" alt="..."> -->
+   <!-- <img [src] = 'ProductList.productImage' class="card-img-top" alt="Product Iamge"/>
+  <div class="card-body">
+    <h5 class="card-title">{{ProductList.productName}}</h5>
+    <p>Amount available in stock: {{ProductList.productQuantity}}</p>
+    <p>Product price: {{ProductList.productPrice}}</p>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <button href="#" class="btn btn-primary">Go somewhere</button>
+  </div>
+</div> --> 
+<!-- using @for for data binding -->
+<div class="search-container mb-4">
+    <div class="input-group">
+        <input 
+            type="text" 
+            class="form-control"
+            placeholder="Search products..."
+            [(ngModel)]="searchTerm"
+            (ngModelChange)="searchProducts()"
+        >
+    </div>
+</div>
+
+<div class="row">
+    @for(products of filteredProducts; track products){
+        <div class="col-md-3 m-5">
+        <!-- Add productCard directive -->
+        <div class="card" 
+             style="width: 18rem;"
+             productCard
+             [ngClass]="{'last-item': products.productQuantity === 1}"
+             [ngStyle]="{'background-color': products.productQuantity === 1 ? 'yellow' : ''}">
+            @if(products.showImg){
+                <img [src] = 'products.productImage' class="card-img-top" alt="product Image">
+            }@else{
+                <!-- <div><p>Thanks for purchasing from our Store {{StoreProperty.clietName}}</p></div> -->
+                <div class="m-2"><p>Thanks for purchasing from our Store {{products.ClientName}}</p></div>
+            }
+        
+        <div class="card-body">
+            <!-- interpulation -->
+            <h5 class="card-title">{{products.productName}}</h5>
+            <p>Product Quanitity: {{products.productQuantity}}</p>
+            <p>Product Price: {{products.productPrice}}</p>
+            <p class="card-text">{{products.productDescription}}</p>
+            <button class="btn btn-primary" [disabled]="products.productQuantity==0">
+                <i class="fa-solid fa-bag-shopping"></i> Add to cart
+            </button>
+            <!-- Add new Buy button -->
+            <button class="btn btn-success ms-2" 
+                    (click)="buyProduct(products.productId)"
+                    [disabled]="products.productQuantity === 0">
+                Buy Now
+            </button>
+        </div>
+        <div class="d-flex m-3 justify-content-between">
+            @switch (products.productQuantity){
+                @case(0){
+                    <p class="text-danger">Out of stock</p>
+                }
+                @case(1){
+                    <p class="text-warning">Last Item available</p>
+                }
+                @default {
+                    <p class="text-success">In stock</p>
+                }
+            }
+            <button class="btn btn-dark" (click)="toggle(products.productImage)">Buy</button>
+        </div>
+        </div>
+    </div>
+    }
+    
+</div>

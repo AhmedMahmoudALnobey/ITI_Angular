@@ -1,0 +1,150 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "productName": "cookies",
+      "productImgUrl": "https://images.pexels.com/photos/6996302/pexels-photo-6996302.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "productQuantity": 0,
+      "productPrice": 200,
+      "categoryId": 1,
+      "productDetails": "lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem  lorem lorem lorem lorem lorem lorem  "
+    },
+    {
+      "id": "2",
+      "productName": "milkey cookies",
+      "productImgUrl": "https://images.pexels.com/photos/6119145/pexels-photo-6119145.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "productQuantity": 20,
+      "productPrice": 200,
+      "categoryId": 2,
+      "productDetails": "lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem  lorem lorem lorem lorem lorem lorem  "
+    },
+    {
+      "id": "3",
+      "productName": "milk and cookies",
+      "productImgUrl": "https://images.pexels.com/photos/5996524/pexels-photo-5996524.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "productQuantity": 0,
+      "productPrice": 200,
+      "categoryId": 1,
+      "productDetails": "lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem  lorem lorem lorem lorem lorem lorem  "
+    },
+    {
+      "id": "4",
+      "productName": "biscuits",
+      "productImgUrl": "https://images.pexels.com/photos/266706/pexels-photo-266706.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "productQuantity": 1,
+      "productPrice": 200,
+      "categoryId": 2,
+      "productDetails": "lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem  lorem lorem lorem lorem lorem lorem  "
+    },
+    {
+      "id": "5",
+      "productName": "oreo",
+      "productImgUrl": "https://images.pexels.com/photos/3252137/pexels-photo-3252137.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "productQuantity": 20,
+      "productPrice": 200,
+      "categoryId": 2,
+      "productDetails": "lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem  lorem lorem lorem lorem lorem lorem  "
+    },
+    {
+      "id": "6",
+      "productName": "nescafe",
+      "productImgUrl": "https://images.pexels.com/photos/3186743/pexels-photo-3186743.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "productQuantity": 20,
+      "productPrice": 200,
+      "categoryId": 2,
+      "productDetails": "lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem  lorem lorem lorem lorem lorem lorem  "
+    },
+    {
+      "id": "7",
+      "productName": "coffee",
+      "productImgUrl": "https://images.pexels.com/photos/2414936/pexels-photo-2414936.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "productQuantity": 20,
+      "productPrice": 200,
+      "categoryId": 3,
+      "productDetails": "lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem  lorem lorem lorem lorem lorem lorem  "
+    },
+    {
+      "id": "8",
+      "productName": "frensh cofee",
+      "productImgUrl": "https://images.pexels.com/photos/2130141/pexels-photo-2130141.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "productQuantity": 20,
+      "productPrice": 200,
+      "categoryId": 1,
+      "productDetails": "lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem lorem  lorem lorem lorem lorem lorem lorem  "
+    },
+    {
+      "id": "9",
+      "productName": "asfasdf",
+      "productImgUrl": "https://images.pexels.com/photos/32349315/pexels-photo-32349315.jpeg",
+      "productQuantity": 20,
+      "productPrice": 220000,
+      "categoryId": "asdfsdaf",
+      "productDetails": "asdfasdfsadf"
+    },
+    {
+      "id": "10",
+      "productName": "happy face",
+      "productImgUrl": "https://images.pexels.com/photos/31173336/pexels-photo-31173336.jpeg",
+      "productQuantity": 20,
+      "productPrice": 6000000000,
+      "categoryId": "clothes",
+      "productDetails": "asdfasdfasdfasdfadsfsdafasdf"
+    },
+    {
+      "id": "2685",
+      "productName": "test3 ",
+      "productImgUrl": "https://images.pexels.com/photos/18635975/pexels-photo-18635975.jpeg",
+      "productQuantity": 20,
+      "productPrice": 30000,
+      "categoryId": "clothes",
+      "productDetails": "adsfasfdadsfdsaf"
+    },
+    {
+      "id": "9577",
+      "productName": "tahaproduct",
+      "productImgUrl": "https://images.pexels.com/photos/32349315/pexels-photo-32349315.jpeg",
+      "productQuantity": 20,
+      "productPrice": 20000000,
+      "categoryId": "human",
+      "productDetails": "asdfasdfasdfasdfadsf"
+    },
+    {
+      "id": "9436",
+      "productName": "osama",
+      "productImgUrl": "https://images.pexels.com/photos/7244809/pexels-photo-7244809.jpeg",
+      "productQuantity": 300,
+      "productPrice": 3000,
+      "categoryId": "clothes",
+      "productDetails": "fasdfdasfdasfsadf"
+    },
+    {
+      "id": "1337",
+      "productName": "productOne",
+      "productImgUrl": "https://images.pexels.com/photos/32470928/pexels-photo-32470928.jpeg",
+      "productQuantity": 20,
+      "productPrice": 800000,
+      "categoryId": "animals",
+      "productDetails": "asfdsdafsdafsdafasdfdsaffsda"
+    }
+  ],
+  "category": [
+    {
+      "catName": "cat1",
+      "id": "26b8"
+    }
+  ],
+  "users": [
+    {
+      "id": "e5ad",
+      "fname": "ahmed",
+      "email": "ahmed@gmail.com",
+      "password": "adsfasdf"
+    },
+    {
+      "id": "5177",
+      "fname": "AHMED",
+      "email": "ahmdaln073@gmail.com",
+      "password": "asdfasdf"
+    }
+  ]
+}

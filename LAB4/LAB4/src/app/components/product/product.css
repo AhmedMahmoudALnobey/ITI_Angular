@@ -1,0 +1,21 @@
+.card {
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  border-radius: 1rem;
+  border: none;
+}
+.card-title {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.card-text strong {
+  color: #6c757d;
+}
+.text-monospace {
+  font-family: 'Fira Mono', 'Consolas', monospace;
+  background: #f8f9fa;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+.bg-white {
+  background: linear-gradient(135deg, #f8fafc 60%, #e3e6f3 100%);
+}

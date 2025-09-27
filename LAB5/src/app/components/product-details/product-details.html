@@ -1,0 +1,15 @@
+<div *ngIf="product; else notFound">
+  <h2>Product Details</h2>
+  <p><strong>Name:</strong> {{ product.productName }}</p>
+  <p><strong>Price:</strong> {{ product.productPrice }}</p>
+  <p><strong>Quantity:</strong> {{ product.productQuantity }}</p>
+  <p><strong>Category:</strong> {{ product.categoryId }}</p>
+  <img *ngIf="product.productImgUrl" [src]="product.productImgUrl" alt="Product Image" style="max-width:200px;" />
+  <div class="mt-4">
+    <button class="btn btn-secondary me-2" (click)="goToPrevious()">Previous Product</button>
+    <button class="btn btn-secondary" (click)="goToNext()">Next Product</button>
+  </div>
+</div>
+<ng-template #notFound>
+  <h2>Product not found</h2>
+</ng-template>

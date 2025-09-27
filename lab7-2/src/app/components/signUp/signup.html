@@ -1,0 +1,83 @@
+<div class="container mt-5">
+  <div class="form-container">
+    <h3 class="form-header">Sign Up Form</h3>
+
+    <form (ngSubmit)="addUser()" #signup="ngForm">
+      <div class="mb-3">
+        <label for="name" class="form-label">First Name</label>
+        <input
+          type="text"
+          class="form-control"
+          id="name"
+          placeholder="Enter your First name"
+          required
+          minlength="5"
+          [(ngModel)]="userProp.fname"
+          name="fname"
+          #fname="ngModel"
+          [ngClass]="{'is-invalid':(fname.touched||fname.dirty)&&fname.invalid,
+        'is-valid':fname.valid
+       }"
+        />
+        <div class="invalid-feedback">
+          @if(fname.errors?.['required']){
+          <p>fname is required</p>
+          }@else if(fname.errors?.['minlength']) {
+          <p>minlength at least 5</p>
+          }
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">Email Address</label>
+        <input
+          type="email"
+          class="form-control"
+          id="email"
+          placeholder="Enter your email"
+          required
+          [(ngModel)]="userProp.email"
+          name="email"
+          #email="ngModel"
+          [ngClass]="{'is-valid':email.valid,'is-invalid':(email.touched||email.dirty)&&email.invalid}"
+        />
+        <div class="invalid-feedback">
+          @if(email.errors?.['required']){
+          <p>email is required</p>
+          }
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="password" class="form-label">Password</label>
+        <input
+          type="password"
+          class="form-control"
+          id="password"
+          placeholder="Enter your password"
+          required
+          minlength="6"
+          [(ngModel)]="userProp.password"
+          name="password"
+          #password="ngModel"
+          [ngClass]="{
+            'is-invalid': (password.touched || password.dirty) && password.invalid,
+            'is-valid': password.valid
+          }"
+        />
+        <div class="invalid-feedback">
+          {{ password.errors?.['required'] ? 'Password is required' :
+          password.errors?.['minlength'] ? 'Minlength at least 6' : '' }}
+        </div>
+      </div>
+
+      <button
+        type="submit"
+        class="btn btn-info w-100"
+        [disabled]="signup.invalid"
+      >
+        Submit
+      </button>
+    </form>
+  </div>
+</div>

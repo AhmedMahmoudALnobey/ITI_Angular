@@ -1,0 +1,65 @@
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.search-container {
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.last-item {
+    background-color: #fff3cd;
+    border: 1px solid #ffeeba;
+}
+
+.btn {
+    transition: all 0.2s ease;
+}
+
+.btn:hover:not(:disabled) {
+    transform: scale(1.05);
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.text-success {
+    color: #28a745;
+}
+
+.text-warning {
+    color: #ffc107;
+}
+
+.text-danger {
+    color: #dc3545;
+}
+
+/* Add some spacing between buttons */
+.btn {
+    margin-right: 5px;
+}
+
+.search-container input {
+    border-radius: 4px;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
